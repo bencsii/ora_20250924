@@ -1,0 +1,33 @@
+﻿<Window x:Class="ora_20250924.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ora_20250924"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+	<Grid>
+		<StackPanel>
+			<TextBlock TextWrapping="Wrap" Text="Valaszd ki a kedvenc szined" FontWeight="Bold"/>
+			<RadioButton x:Name="rb_Red" Content="Piros" GroupName="Colors"/>
+			<RadioButton x:Name="rb_Green" Content="Zold" GroupName="Colors"/>
+			<RadioButton x:Name="rb_Blue" Content="Kek" GroupName="Colors"/>
+			<Label/>
+
+
+			<CheckBox x:Name="cb_reading" Content="Olvasas"/>
+			<CheckBox x:Name="cb_sport" Content="Sportolas"/>
+			<CheckBox x:Name="cb_zene" Content="Zene"/>
+
+			<!--Checkbox tobbet is ki lehet valasztani-->
+
+
+
+			<Button x:Name="btn_eredmeny" Content="Mutasd az eredmenyt" Margin="0,20,0,10" Click="btn_eredmeny_Click"/>
+			<TextBox x:Name="tb_eredmeny" TextWrapping="Wrap" Text="" Width="120" FontSize="16"/>
+
+			<!--RadioButton csak egyet valaszthatok az opciok kozul-->
+		</StackPanel>
+
+	</Grid>
+</Window>
